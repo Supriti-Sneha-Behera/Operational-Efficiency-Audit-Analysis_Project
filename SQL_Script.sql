@@ -404,4 +404,5 @@ SELECT
         2
     ) AS Weighted_Portfolio_Avg_Risk_Score
 FROM Channel_Risk
-ORDER BY Channel_Avg_Risk_Score DESC;
+ORDER BY Channel_Avg_Risk_Score DESC
+;
