@@ -11,7 +11,7 @@ When a customer applies for a loan and they want their money fast. If the bank t
 * Microsoft Excel
 * MySQL
 * Microsoft PowerBI
-  ---
+---
 # Purpose of Tools
 * Microsoft Excel
   * Performed initial data inspection and exploratory profiling to understand schema structure, row counts, and raw data distributions.
