@@ -24,3 +24,5 @@ When a customer applies for a loan and they want their money fast. If the bank t
   * Connected to the structured data to build a clean data model, define relationships, and write dynamic DAX measures for core KPIs and percentage breakdowns.
   * Bridged complex backend logic into an intuitive, executive-ready visual layout that brings key trends and segment comparisons to life.
   * Enabled stakeholders to dynamically filter, slice, and drill down across segments to support data-driven decision-making.
+---
+
