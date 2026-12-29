@@ -18,7 +18,8 @@ When a customer applies for a loan and they want their money fast. If the bank t
   * Cleaned and standardized raw spreadsheet entries—removing duplicates, trimming whitespace, fixing inconsistent formatting, and handling blank cells prior to database import.
 * MySQL
   * Imported the cleaned dataset into a structured relational database and ran validation queries to check for null values, missing keys, and duplicate records to prevent skewed metrics.
-  * Transformed raw continuous variables into logical business brackets using SQL case statements for clearer segmentation.Engineered multi-variable analytical queries joins, aggregations, and CTEs to uncover hidden patterns and interactions that standard reports miss.
+  * Transformed raw continuous variables into logical business brackets using SQL case statements for clearer segmentation.
+  * Engineered multi-variable analytical queries joins, aggregations, and CTEs to uncover hidden patterns and interactions that standard reports miss.
 * Microsoft Power BI
   * Connected to the structured data to build a clean data model, define relationships, and write dynamic DAX measures for core KPIs and percentage breakdowns.
   * Bridged complex backend logic into an intuitive, executive-ready visual layout that brings key trends and segment comparisons to life.
